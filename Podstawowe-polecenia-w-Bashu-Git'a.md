@@ -1,17 +1,17 @@
-Welcome to the Gofer wiki!Komendy Git
+# Komendy Git
 
-pwd - wyświetlenie ścieżki w której się znajduję
+**pwd** - wyświetlenie ścieżki w której się znajduję
  
 
-cd <nazwa katalogu> - wejście w odpowiedni katalog
-ls - wyświetlenie listy plików i folderów w bieżącym katalogu
+**cd <nazwa katalogu>** - wejście w odpowiedni katalog
+**ls** - wyświetlenie listy plików i folderów w bieżącym katalogu
  
-Tworzenie repozytorium
-git init - zainicjowanie stworzenie nowego repozytrium Gita
+### Tworzenie repozytorium
+**git init** - zainicjowanie stworzenie nowego repozytrium Gita
  
 Mamy teraz informacje, że bazujemy na branchu master oraz w katalogu „repo” stworzył się katalog „.git” z repozytorium
 
-git status - informacje o naszym repozytorium oraz pokazuje pliki które mogą być załadowane do brancha i które można skomitować.
+**git status** - informacje o naszym repozytorium oraz pokazuje pliki które mogą być załadowane do brancha i które można skomitować.
 Wynik:
  
 Po wgraniu jakichś plików np. Aplikacje.txt i Wymagania.txt do katalogu „repo” możemy wyświetlić ich status.
@@ -19,25 +19,24 @@ Po wgraniu jakichś plików np. Aplikacje.txt i Wymagania.txt do katalogu „rep
 Na czerwono wyświetlane są pliki nieśledzone, które nie są gotowe do wypuszczenia..
 
 
-Dodawanie plików do indexu
-git add <nazwa pliku> - spowoduje że plik zostanie dodany jako śledzony i będzie gotowy do zapisu. 
+###  Dodawanie plików do indexu
+**git add <nazwa pliku>** - spowoduje że plik zostanie dodany jako śledzony i będzie gotowy do zapisu. 
  Po ponownym odpytaniu git status ten plik będzie oznaczony kolorem zielonym.
  
 
-Git rm –cached Aplikacje.txt – cofnięcie pliku Aplikacje.txt z poziomu śledzenia.
-Git add . – dodanie wszystkich plików jako gotowych do zapisu.
+**Git rm –cached** Aplikacje.txt – cofnięcie pliku Aplikacje.txt z poziomu śledzenia.
+**Git add .** – dodanie wszystkich plików jako gotowych do zapisu.
 
 
-Zapisywanie plików w repozytorium
+### Zapisywanie plików w repozytorium
 Git commit -m ”Treść jaką ma być okraszona informacja dotycząca plików, np. co zostało w nich wprowadzone ”
 
 
-Historia commitów
+### Historia commitów
 Git log – informacja o wcześniejszych commitach
  
-
-git config --global user.name "Łukasz Nogański" – zmiana w polu Author osoby która tworzy commit
-git config --global user.email "lnoganski" – zmiana w polu adres email osoby która tworzy commit
+**git config --global user.name** "Łukasz Nogański" – zmiana w polu Author osoby która tworzy commit
+**git config --global user.email** "lnoganski" – zmiana w polu adres email osoby która tworzy commit
 
 Weryfikacja i podgląd zmian w pliku
 Git diff Aplikacja.txt – wyświetla zmiany jakie zostały wprowadzone w pliku Aplikacja.txt
